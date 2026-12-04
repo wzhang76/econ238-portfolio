@@ -13,3 +13,4 @@ University of Rochester
 - [Week 9 — Environmental Justice: Who Actually Gets the Benefits?](./week-09-creative/)
 - [Week 10 — MOATS: Keep One Tunnel for Student Voices](Week-10.md)
 - [Week 11 — What If ChatGPT Could Help Pay Our Heating Bills?](Week-11.md)
+- [Week 14 — Do Plastic Bag Bans Actually Benefit the Environment?](Week-14.md)
